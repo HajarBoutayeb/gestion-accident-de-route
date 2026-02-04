@@ -59,5 +59,6 @@ Ce projet vise à analyser les données d’accidents afin de mieux comprendre l
 ## 👥 Auteure
 
 **Hajar Boutayeb**
-📧 Email : hajarboutayeb3@gmail.com 
+
+📧 Email : hajarboutayeb3@gmail.com                                                                                                                                           
 🔗 LinkedIn : https://www.linkedin.com/in/hajar-boutayeb-25bb90303/
